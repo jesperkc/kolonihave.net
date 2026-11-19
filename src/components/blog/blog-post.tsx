@@ -1,16 +1,14 @@
 // solid-refresh
-import { Component, createEffect, createMemo, createSignal, lazy, Show, Suspense } from "solid-js";
-
-import { markdownComponents, PostImage } from "~/components/blog/Markdown";
-import { cache, createAsync, RouteSectionProps, useParams } from "@solidjs/router";
+import { createMemo } from "solid-js";
+import { markdownComponents } from "~/components/blog/Markdown";
+import { RouteSectionProps } from "@solidjs/router";
 import MDXArticle from "~/components/blog/mdx";
-import Breadcrumbs, { TBreadcrumb } from "~/components/breadcrumbs";
+import Breadcrumbs, { buildBreadCrumbs, TBreadcrumb } from "~/components/breadcrumbs";
 import BlogTopGallery from "~/components/blog/blog-top-gallery";
-import { getMdx, Tpostfrontmatter } from "../../../lib/load-posts";
 import PostCssVars from "~/components/blog/postCssVars";
 import { Meta, Title } from "@solidjs/meta";
 import { findNextPost, findPost, findPrevPost } from "~/data/posts";
-import { Frontmatter, Post } from "~/types";
+import { Frontmatter } from "~/types";
 import { MDXProvider } from "solid-mdx";
 import { findSection } from "~/data/sections";
 
@@ -50,7 +48,7 @@ const BlogPost = (props: RouteSectionProps<unknown>) => {
       slug: meta()?.slug,
     });
 
-    return breadcrumbsarray;
+    return buildBreadCrumbs(breadcrumbsarray);
   });
 
   return (
@@ -63,7 +61,7 @@ const BlogPost = (props: RouteSectionProps<unknown>) => {
         {/* <Title title={mdxData()?.frontmatter.title} /> */}
         <MDXArticle meta={meta()}>
           <PostCssVars meta={meta()} />
-          <Breadcrumbs crumbs={breadcrumbs()} />
+          {section() && <Breadcrumbs crumbs={breadcrumbs} />}
           <h1>{meta()?.title}</h1>
           {meta()?.desc && <h2>{meta()?.desc}</h2>}
           {meta()?.image && <img src={meta()?.image} alt={"Illustration"} />}

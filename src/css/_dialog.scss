@@ -1,0 +1,9 @@
+.dialog-overlay {
+  z-index: 5000;
+  background-color: rgb(79 72 72 / 63%);
+  backdrop-filter: blur(2px);
+}
+
+.dialog-content {
+  z-index: 5000;
+}

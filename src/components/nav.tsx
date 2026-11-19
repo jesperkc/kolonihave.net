@@ -1,6 +1,7 @@
 // import { useAuthState } from "react-firebase-hooks/auth";
 // import { auth, db } from "../firebase.config";
-import { BirdHouseIcon24, ToolIcon24 } from "./icons";
+import { A } from "@solidjs/router";
+import { BirdHouseIcon24, PersonIcon24, ToolIcon24, ChatIcon24 } from "./icons";
 // import LinkArrowSvg from "/src/assets/svg/icon-linkarrow.svg";
 import WobblyLine from "./wobbly-line";
 
@@ -9,25 +10,25 @@ const Nav = ({ user }: { user: any }) => {
   return (
     <nav>
       <div class="flex">
-        <div class="flex" style={{ gap: "20" }}>
-          <a href={"/"}>
+        <div class="flex" style={{ gap: "20px" }}>
+          <A href={"/"} end={true}>
             <BirdHouseIcon24 />
-          </a>
-          {/* <a href={"/forum/"}>
+          </A>
+          <A href={"/forum"}>
             <ChatIcon24 />
-          </a> */}
+          </A>
         </div>
 
         <div class="logo">
           <a href={"/"}>Kolonihave.net</a>
         </div>
-        <div class="flex" style={{ gap: "20" }}>
-          {/* <a href={"/profil/"}>
+        <div class="flex" style={{ gap: "20px" }}>
+          <A href={"/profil"}>
             <PersonIcon24 />
-          </a> */}
-          <a href={"/blog/"}>
+          </A>
+          <A href={"/blog"}>
             <ToolIcon24 />
-          </a>
+          </A>
         </div>
       </div>
       <WobblyLine class={"wobbly"} />

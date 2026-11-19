@@ -1,10 +1,9 @@
-
-const WobblyLine = (props: {class: string}) => {
+const WobblyLine = (props: { class?: string }) => {
   return (
     <svg
       class={props.class}
       height="3"
-      width="1440"
+      width="100%"
       viewBox="0 0 1440 6"
       fill="none"
       preserveAspectRatio="none"

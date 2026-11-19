@@ -1,5 +1,5 @@
-import { createEffect, createSignal, For } from "solid-js";
-import ArrowSvg from "/src/assets/svg/icon-arrow.svg";
+import { Accessor, createEffect, createSignal, For } from "solid-js";
+import ArrowSvg from "/src/assets/svg/icon-arrow-16.svg";
 
 export type TBreadcrumb = {
   title: string;
@@ -8,37 +8,27 @@ export type TBreadcrumb = {
   params?: string;
 };
 
-export default function Breadcrumbs(props: { crumbs?: TBreadcrumb[] }) {
-  const [breadcrumbs, setBreadcrumbs] = createSignal<TBreadcrumb[]>([]);
-  const crumbs = () => props.crumbs;
-
-  createEffect(() => {
-    const href = [""];
-    const b: TBreadcrumb[] = [];
-
-    crumbs()?.forEach((crumb) => {
-      href.push(crumb.slug);
-      b.push({
-        ...crumb,
-        href: href.join("/"),
-      });
-    });
-
-    setBreadcrumbs(b);
+export const buildBreadCrumbs = (arr: TBreadcrumb[]) => {
+  const href = [""];
+  arr.forEach((crumb) => {
+    href.push(crumb.slug);
+    crumb.href = href.join("/");
   });
 
+  console.log("breadcrumbs arr", arr);
+
+  return arr;
+};
+
+export default function Breadcrumbs({ crumbs }: { crumbs: Accessor<TBreadcrumb[]> }) {
   return (
     <div class="breadcrumbs">
-      {/* <ArrowSvg /> */}
-      <For each={breadcrumbs()}>
+      <ArrowSvg />
+      <For each={crumbs()}>
         {(crumb) => {
           return (
             <div>
-              <a
-                href={`${crumb.href}${crumb.params ? `?${crumb.params}` : ""}`}
-              >
-                {crumb.title}
-              </a>
+              <a href={`${crumb.href}${crumb.params ? `?${crumb.params}` : ""}`}>{crumb.title}</a>
             </div>
           );
         }}

@@ -1,20 +1,7 @@
-import Breadcrumbs from "~/components/breadcrumbs";
-
 import styles from "~/css/calendar-year-style.module.scss";
 import { For, Suspense } from "solid-js";
-import { Post, Section } from "~/types";
+import { Post } from "~/types";
 import { findSectionPosts } from "~/data/posts";
-
-const breadcrumbs = [
-  {
-    title: "Blog",
-    slug: "blog",
-  },
-  {
-    title: "Året i haven",
-    slug: "aaret-i-haven",
-  },
-];
 
 const thismonth = new Date().getMonth();
 
@@ -25,7 +12,6 @@ const YearPageIndex = () => {
     <div class={[styles["calendar-year-grid"], "mdx"].join(" ")}>
       <h1 class="has-text-centered">Årets gang i kolonihaven</h1>
       <ul>
-        {/* <Counter /> */}
         <Suspense>
           <For each={posts}>
             {(month, i) => {

@@ -1,34 +1,39 @@
 import { useParams, type RouteSectionProps } from "@solidjs/router";
-import { For } from "solid-js";
+import { createMemo, For } from "solid-js";
 import { findSectionPosts } from "~/data/posts";
-import Breadcrumbs, { TBreadcrumb } from "../breadcrumbs";
-import { findSection, allSections, findSections } from "~/data/sections";
-import { Section } from "~/types";
+import Breadcrumbs, { buildBreadCrumbs, TBreadcrumb } from "../breadcrumbs";
+import { allSections, findSections } from "~/data/sections";
+import { TBlogPost, TBlogSection } from "~/types";
 import YearPageIndex from "./aaret-i-haven-index";
 
 const BlogSection = (props: RouteSectionProps<unknown>) => {
   const params = useParams();
 
-  const sections: Section[] | undefined = params.section ? findSections(params.section) : allSections;
+  const sections = params.section ? findSections(params.section) : allSections;
 
-  const breadcrumbs: TBreadcrumb[] = [
-    {
-      title: "Blog",
-      slug: "blog",
-    },
-  ];
+  const breadcrumbs = createMemo(() => {
+    const arr: TBreadcrumb[] = [
+      {
+        title: "Blog",
+        slug: "blog",
+      },
+    ];
 
-  if (sections && sections?.length < 2) {
-    breadcrumbs.push({
-      title: sections[0].title,
-      slug: sections[0].slug,
-    });
-  }
+    if (sections && sections?.length < 2) {
+      arr.push({
+        title: sections[0].title,
+        slug: sections[0].slug || "",
+      });
+    }
+
+    return buildBreadCrumbs(arr);
+  });
+
   console.log("BlogSectionList section", params.section);
 
   return (
     <main>
-      {breadcrumbs && breadcrumbs.length > 1 && <Breadcrumbs crumbs={breadcrumbs} />}
+      {sections && breadcrumbs().length > 1 && <Breadcrumbs crumbs={breadcrumbs} />}
 
       {params.section !== "aaret-i-haven" ? (
         <For each={sections}>{(section) => <BlogSectionList section={section} />}</For>
@@ -39,7 +44,7 @@ const BlogSection = (props: RouteSectionProps<unknown>) => {
   );
 };
 
-const BlogSectionList = ({ section }: { section: Section }) => {
+const BlogSectionList = ({ section }: { section: TBlogSection }) => {
   const posts = findSectionPosts(section.id);
   console.log("BlogSectionList section", section);
 

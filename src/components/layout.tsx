@@ -4,6 +4,15 @@ import { For, type ParentComponent } from "solid-js";
 import { clientOnly } from "@solidjs/start";
 import Nav from "./nav";
 import { Link, Meta } from "@solidjs/meta";
+import AuthContextProvider from "~/context/authContext";
+import ForumContextProvider from "~/context/forumContext";
+
+import { da } from "date-fns/locale";
+import { setDefaultOptions } from "date-fns";
+
+setDefaultOptions({
+  locale: da,
+});
 
 const DarkModeToggle = clientOnly(() =>
   import("./DarkModeToggle").then((r) => ({
@@ -13,18 +22,18 @@ const DarkModeToggle = clientOnly(() =>
 
 const Layout = (props: any) => {
   return (
-    <>
-      <Link href="//fonts.googleapis.com/css?family=Fauna+One:400" rel="stylesheet" type="text/css" />
-
-      <a href="#main-content" class="sr-only">
-        Skip to main content
-      </a>
-      <div class="page-wrapper">
-        {/* <DarkModeToggle /> */}
-        <Nav user={null} />
-        {props.children}
-      </div>
-    </>
+    <ForumContextProvider>
+      <AuthContextProvider>
+        <a href="#main-content" class="sr-only">
+          Skip to main content
+        </a>
+        <div class="page-wrapper">
+          {/* <DarkModeToggle /> */}
+          <Nav user={null} />
+          {props.children}
+        </div>
+      </AuthContextProvider>
+    </ForumContextProvider>
   );
 };
 

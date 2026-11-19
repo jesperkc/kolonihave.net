@@ -1,6 +1,6 @@
 // @ts-expect-error
 import Posts from "./posts.json";
-import type { Frontmatter, Post, PostSeries } from "~/types";
+import type { Frontmatter, Post, TBlogPost } from "~/types";
 
 export const posts: Post[][] = Object.keys(Posts).map((key: string) => {
   return Posts[key].map((p: Post, i: number) => ({
@@ -10,7 +10,7 @@ export const posts: Post[][] = Object.keys(Posts).map((key: string) => {
   }));
 });
 
-export const findSectionPosts = (section: string): Post[] | undefined => {
+export const findSectionPosts = (section: string): TBlogPost[] | undefined => {
   return Posts[section];
 };
 

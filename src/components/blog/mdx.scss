@@ -2,7 +2,7 @@
   background-color: inherit;
 
   --headlineColor: var(--headlineColorLight, --basecolor);
-  [data-theme="dark"] {
+  [data-kb-theme="dark"] {
     /* //@media (prefers-color-scheme: dark) { */
     --headlineColor: var(--headlineColorDark, --basecolor);
   }

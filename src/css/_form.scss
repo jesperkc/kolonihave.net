@@ -62,13 +62,6 @@
 // 	white-space: nowrap;
 // }
 
-// .form-label {
-//   @apply .text-gray-700;
-// }
-// .form-small {
-//   @apply .text-gray-700;
-// }
-
 :root {
   --inputBackgroundColorLight: #ddd7cd;
   --inputBackgroundColorDark: #4c4d4a;
@@ -81,7 +74,7 @@
   --inputBorderColor: var(--inputBorderColorLight);
   --inputColor: var(--inputColorLight);
 
-  [data-theme="dark"] {
+  [data-kb-theme="dark"] {
     // @media (prefers-color-scheme: dark) {
     --inputDisabledBackgroundColor: var(--inputBackgroundColorDark);
     --inputDisabledBorderColor: var(--inputBorderColorDark);
@@ -175,4 +168,31 @@ fieldset[disabled] .input {
   &:after {
     box-shadow: 0px 0px 0px 1px;
   }
+}
+
+.button-green {
+  --primary: var(--green);
+  --radius: 20px;
+  // border: 0;
+
+  svg {
+    margin-left: 5px;
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  path {
+    stroke: white;
+  }
+  // background-color: var(--green);
+}
+
+button,
+input,
+textarea {
+  font-family: var(--font);
+}
+
+input.bg-inherit,
+textarea.bg-inherit {
+  background-color: white;
 }
