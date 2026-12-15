@@ -13,6 +13,12 @@ export default createHandler(() => (
 					<script>
 						{`document.documentElement.classList.toggle('dark', window.matchMedia('(prefers-color-scheme: dark)').matches)`}
 					</script>
+					<script
+						defer
+						src="https://stats.strangeklitgaard.dk/script.js"
+						data-website-id="98af4146-fda5-4336-a1b2-d1cc982b274a"
+						data-domains="kolonihave.net,www.kolonihave.net"
+					/>
 					{assets}
 				</head>
 				<body class="font-mono bg-white dark:bg-black dark:text-white">
