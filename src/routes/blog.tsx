@@ -9,7 +9,6 @@ import type { Post } from "~/types";
 
 const Blog = (props: RouteSectionProps<unknown>) => {
   const params = useParams();
-  console.log("Blog params", params);
   return props.children;
 };
 export default Blog;

@@ -1,34 +1,38 @@
 .monthly-blog {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  img {
-    position: absolute;
-    top: -30px;
-    right: -20px;
-    width: min(150px, 50%);
-
-    filter: drop-shadow(2px 0px 0 var(--borderColor)) drop-shadow(0px 2px 0 var(--borderColor)) drop-shadow(-2px -0px 0 var(--borderColor))
-      drop-shadow(-0px -2px 0 var(--borderColor));
-  }
-
-  display: flex;
   flex-direction: column;
-  height: 100%;
-  width: 230px;
-  text-align: center;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 18rem;
   aspect-ratio: 1 / 1;
+  text-align: center;
 
-  h5 {
-    margin-bottom: 1rem;
-  }
-  p {
-  }
-
-  a,
-  a:hover {
-    padding: 1rem;
-    margin-bottom: -1rem;
+  h1 {
+    font-size: 2.5rem;
     color: inherit;
+  }
+
+  p {
+    max-width: 14rem;
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  span {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  &:hover span {
+    text-decoration-thickness: 2px;
+  }
+
+  @media screen and (width > 800px) {
+    width: 20rem;
+
+    h1 {
+      font-size: 3rem;
+    }
   }
 }

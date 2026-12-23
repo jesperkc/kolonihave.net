@@ -1,28 +1,23 @@
-import { A, RouteSectionProps } from "@solidjs/router";
-import { For, type ParentComponent } from "solid-js";
-// import { TextHoverJump } from "./TextHoverJump";
-import { clientOnly } from "@solidjs/start";
+import { Link } from "@solidjs/meta";
+import type { ParentComponent } from "solid-js";
+import Footer from "./footer";
 import Nav from "./nav";
-import { Link, Meta } from "@solidjs/meta";
 
-const DarkModeToggle = clientOnly(() =>
-  import("./DarkModeToggle").then((r) => ({
-    default: r.DarkModeToggle,
-  }))
-);
-
-const Layout = (props: any) => {
+const Layout: ParentComponent = (props) => {
   return (
     <>
-      <Link href="//fonts.googleapis.com/css?family=Fauna+One:400" rel="stylesheet" type="text/css" />
+      <Link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+      <Link href="https://fonts.googleapis.com/css2?family=Fauna+One&display=swap" rel="stylesheet" type="text/css" />
 
-      <a href="#main-content" class="sr-only">
-        Skip to main content
+      <a href="#main-content" class="skip-link">
+        Spring til indhold
       </a>
       <div class="page-wrapper">
-        {/* <DarkModeToggle /> */}
-        <Nav user={null} />
-        {props.children}
+        <Nav />
+        <div id="main-content" class="page-content" tabindex="-1">
+          {props.children}
+        </div>
+        <Footer />
       </div>
     </>
   );

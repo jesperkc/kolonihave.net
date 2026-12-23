@@ -1,64 +1,70 @@
+import { Title } from "@solidjs/meta";
 import { useParams, type RouteSectionProps } from "@solidjs/router";
-import { For } from "solid-js";
+import { For, Match, Show, Switch } from "solid-js";
+import { Dynamic } from "solid-js/web";
 import { findSectionPosts } from "~/data/posts";
-import Breadcrumbs, { TBreadcrumb } from "../breadcrumbs";
-import { findSection, allSections, findSections } from "~/data/sections";
-import { Section } from "~/types";
+import { allSections, findSection } from "~/data/sections";
+import type { Section } from "~/types";
+import Breadcrumbs from "../breadcrumbs";
 import YearPageIndex from "./aaret-i-haven-index";
+import MonthGrid from "./month-grid";
+import PostList from "./post-list";
 
-const BlogSection = (props: RouteSectionProps<unknown>) => {
+const seasons = [
+  { id: 1, title: "Forår" },
+  { id: 2, title: "Sommer" },
+  { id: 3, title: "Efterår" },
+  { id: 4, title: "Vinter" },
+];
+
+const BlogSection = (_props: RouteSectionProps<unknown>) => {
   const params = useParams();
-
-  const sections: Section[] | undefined = params.section ? findSections(params.section) : allSections;
-
-  const breadcrumbs: TBreadcrumb[] = [
-    {
-      title: "Blog",
-      slug: "blog",
-    },
-  ];
-
-  if (sections && sections?.length < 2) {
-    breadcrumbs.push({
-      title: sections[0].title,
-      slug: sections[0].slug,
-    });
-  }
-  console.log("BlogSectionList section", params.section);
+  const section = () => (params.section ? findSection(params.section) : undefined);
 
   return (
     <main>
-      {breadcrumbs && breadcrumbs.length > 1 && <Breadcrumbs crumbs={breadcrumbs} />}
-
-      {params.section !== "aaret-i-haven" ? (
-        <For each={sections}>{(section) => <BlogSectionList section={section} />}</For>
-      ) : (
-        <YearPageIndex />
-      )}
+      <Title>{`${section()?.title ?? "Blog"} | Kolonihave.net`}</Title>
+      <Show when={section()} keyed fallback={<For each={allSections}>{(s) => <SectionOverview section={s} heading="h2" />}</For>}>
+        {(s) => (
+          <>
+            <Breadcrumbs crumbs={[{ title: "Blog", slug: "blog" }, s]} />
+            <Show when={s.id === "monthlypost"} fallback={<SectionOverview section={s} heading="h1" />}>
+              <YearPageIndex />
+            </Show>
+          </>
+        )}
+      </Show>
     </main>
   );
 };
 
-const BlogSectionList = ({ section }: { section: Section }) => {
-  const posts = findSectionPosts(section.id);
-  console.log("BlogSectionList section", section);
+const SectionOverview = (props: { section: Section; heading: "h1" | "h2" }) => {
+  const posts = () => findSectionPosts(props.section.id) ?? [];
+  const usedSeasons = () => seasons.filter((season) => posts().some((post) => Number(post.season) === season.id));
 
   return (
-    <div>
-      <h2>{section.title}</h2>
-      <br />
-      <ul class="dash-list">
-        <For each={posts}>
-          {(post) => (
-            <li>
-              <a href={`/blog/${section.slug}/${post.slug}`}>{post?.title}</a>
-            </li>
-          )}
-        </For>
-      </ul>
-      <br />
-      <br />
-    </div>
+    <section class="section-overview">
+      <Dynamic component={props.heading}>{props.section.title}</Dynamic>
+      <Switch fallback={<PostList posts={posts()} sectionSlug={props.section.slug} class="columns" />}>
+        <Match when={props.section.id === "monthlypost"}>
+          <MonthGrid />
+        </Match>
+        <Match when={props.section.id === "inspiration"}>
+          <div class="season-columns">
+            <For each={usedSeasons()}>
+              {(season) => (
+                <div>
+                  <Dynamic component={props.heading === "h1" ? "h2" : "h3"} class="season-title">
+                    {season.title}
+                  </Dynamic>
+                  <PostList posts={posts().filter((post) => Number(post.season) === season.id)} sectionSlug={props.section.slug} />
+                </div>
+              )}
+            </For>
+          </div>
+        </Match>
+      </Switch>
+    </section>
   );
 };
 

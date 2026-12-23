@@ -45,6 +45,19 @@ $github-invert: findColorInvert($github);
 @use "mdx-style";
 // @use "navigation";
 
+// The hand-drawn ground line under the hero picture and above the footer
+@mixin wave {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 38px;
+  pointer-events: none;
+  mask-image: url("data:image/svg+xml,%3Csvg width='1440' height='38' viewBox='0 0 1440 38' preserveAspectRatio='none' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M89 10C50 10 39.9933 16.2206 0 15V38L1440 38V15C1418.5 15.5 1308 0 1248.5 0C1189 0 1077.5 24.5 998 24.5C936 24.5 915 16 773.5 16C610.293 16 617.216 7.5 454.5 7.5C409.5 7.5 372 18.5 340.5 18.5C309 18.5 128 10 89 10Z' fill='%23DDD7CD'/%3E%3C/svg%3E%0A");
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+}
+
 :root {
   --font-fauna-one: "Fauna One", serif;
   --headerfont: serif;
@@ -58,10 +71,13 @@ $github-invert: findColorInvert($github);
   --headlineColorDark: var(--colorDark);
   --backgroundColorBoxLight: var(--backgroundColorLight);
   --backgroundColorBoxDark: var(--backgroundColorDark);
-  --linkColorLight: #ff701d;
+  --linkColorLight: #9c3a08;
   --linkColorDark: #eec86f;
-  --linkColorHoverLight: #c1642f;
+  --linkColorHoverLight: #6f2804;
   --linkColorHoverDark: #f6d996;
+
+  --paperColor: #fff2dd;
+  --groundColor: #42554b;
 
   --backgroundColorBox: var(--backgroundColor);
   --contentBackgroundColor: var(--contentBackgroundColorLight);
@@ -104,43 +120,48 @@ body a {
   }
 }
 
-nav {
-  position: absolute;
-  z-index: 100;
-  top: 0;
-  left: 0;
-  background-color: transparent;
-  width: 100%;
+.site-nav {
+  position: relative;
+  z-index: 2;
   font-family: var(--font-fauna-one), serif;
-  & > div {
-    max-width: 1024px;
-    margin: 0 auto;
-    padding: 0 2rem;
-  }
-  > div {
+
+  .site-nav-inner {
     display: flex;
     align-items: center;
-    height: 6rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.25rem 2rem;
+    max-width: 1024px;
+    min-height: 6rem;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+  }
 
-    a,
+  a {
+    color: var(--basecolor);
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.75rem;
+
+    a {
+      display: block;
+      padding: 0.5rem 0;
+      text-underline-offset: 0.4em;
+      text-decoration-thickness: 2px;
+    }
+
     a:hover,
-    a:visited {
-      color: var(--basecolor);
+    a[aria-current] {
+      text-decoration-line: underline;
     }
   }
 
-  svg path[fill],
-  svg rect[fill] {
-    fill: var(--basecolor);
-  }
   svg path[stroke],
   svg rect[stroke] {
     stroke: var(--basecolor);
-  }
-
-  .logo {
-    margin: 0 auto;
-    font-size: 1.25rem;
   }
 
   .wobbly {
@@ -148,7 +169,61 @@ nav {
     bottom: 0;
     left: 5%;
     width: 90%;
+
+    path {
+      fill: var(--basecolor);
+    }
   }
+
+  @media screen and (width <= 700px) {
+    .site-nav-inner {
+      flex-direction: column;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    ul {
+      justify-content: center;
+      gap: 0 1.25rem;
+    }
+  }
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-fauna-one), serif;
+  font-size: 1.5rem;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--paperColor);
+  transform: translateY(-200%);
+
+  &:focus {
+    transform: none;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--basecolor);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+#main-content:focus {
+  outline: none;
+}
+
+::selection {
+  background: var(--groundColor);
+  color: var(--paperColor);
 }
 
 hr {
@@ -173,46 +248,53 @@ hr {
 }
 
 .page-wrapper {
-  margin: 6rem 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-main {
+.page-content {
+  flex: 1;
+}
+
+main,
+.container {
   width: 100%;
   max-width: 1024px;
   margin: 0 auto;
   padding: 0 2rem;
+  font-family: var(--font-fauna-one), serif;
+}
+
+main {
   padding-top: 3rem;
-  font-family: var(--font-fauna-one);
+  padding-bottom: 5rem;
+
+  &.home {
+    max-width: none;
+    padding: 0 0 5rem;
+  }
+}
+
+@media screen and (width <= 500px) {
+  main:not(.home),
+  .container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
 }
 .hero {
-  // --backgroundImage: url("/images/heroes/hero-cosy-communal-garden-in-wintertime-with-bonfire-96141.jpg");
   position: relative;
-  margin: 0 auto;
   margin-top: -2px;
-  padding-top: 3rem;
   background-color: var(--contentBackgroundColor);
-  background-size: cover;
   background-image: var(--backgroundImage);
-  margin-bottom: 100px;
-  font-family: var(--font-fauna-one);
+  background-size: cover;
+  background-position: center bottom;
 
   &:after {
-    content: "";
-    position: absolute;
+    @include wave;
     bottom: -1px;
-    left: 0;
-    background: var(--contentBackgroundColor);
-    mask-image: url("data:image/svg+xml,%3Csvg width='1440' height='38' viewBox='0 0 1440 38' preserveAspectRatio='none' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M89 10C50 10 39.9933 16.2206 0 15V38L1440 38V15C1418.5 15.5 1308 0 1248.5 0C1189 0 1077.5 24.5 998 24.5C936 24.5 915 16 773.5 16C610.293 16 617.216 7.5 454.5 7.5C409.5 7.5 372 18.5 340.5 18.5C309 18.5 128 10 89 10Z' fill='%23DDD7CD'/%3E%3C/svg%3E%0A");
-    height: 20px;
-    width: 100%;
-    background-size: 100%;
-    background-position: bottom;
-    background-repeat: no-repeat;
-  }
-
-  main {
-    position: relative;
-    z-index: 1;
+    background: var(--backgroundColor);
   }
 }
 
@@ -223,6 +305,7 @@ ul {
 
 .breadcrumbs {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   margin-bottom: 2rem;
   position: relative;
@@ -231,10 +314,11 @@ ul {
     padding: 0 0.5rem;
   }
   a {
-    color: var(--headlineColor, --linkColor);
+    color: inherit;
   }
   a:hover {
-    color: var(--headlineColor);
+    color: inherit;
+    text-decoration: underline;
   }
 
   svg {
@@ -258,25 +342,28 @@ h3,
 h4,
 h5,
 h6 {
-  line-height: 1;
+  line-height: 1.1;
+  // Fauna One only has a regular weight, so bold would be a synthetic smear
+  font-weight: 400;
+  text-wrap: balance;
 }
 
 h1 {
-  font-size: 6rem;
-
+  font-size: clamp(2.5rem, 1.4rem + 4.8vw, 4.75rem);
+  letter-spacing: -0.015em;
   color: var(--basecolor);
 }
 h2 {
-  font-size: 3rem;
+  font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem);
 }
 h3 {
-  font-size: 2.5rem;
+  font-size: 1.5rem;
 }
 h4 {
-  font-size: 2rem;
+  font-size: 1.375rem;
 }
 h5 {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
 }
 h6 {
   font-size: 1rem;
@@ -308,50 +395,102 @@ h6 {
 }
 
 ul.dash-list {
-  padding-left: 1rem;
   li {
-    padding: 5px 0;
-    transition: transform 200ms;
-  }
-  a::before {
-    content: "~ ";
-    margin-left: -0.8rem;
-    color: inherit;
-  }
-
-  li:hover {
-    transform: translateX(10px);
-    display: inline-block;
+    padding: 0.4rem 0;
+    line-height: 1.4;
+    break-inside: avoid;
   }
 
   a {
-    padding: 5px 0;
+    display: inline-block;
+    position: relative;
+    padding-left: 1.1rem;
+    vertical-align: top;
+    color: var(--basecolor);
+    text-underline-offset: 0.3em;
+    transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1);
+
+    &::before {
+      content: "~";
+      position: absolute;
+      left: 0;
+      color: var(--linkColor);
+    }
+
+    &:hover {
+      color: var(--linkColor);
+      transform: translateX(6px);
+    }
+  }
+
+  &.columns {
+    columns: 9rem auto;
+    column-gap: 2rem;
+  }
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+
+  a {
+    flex: none;
+    text-underline-offset: 0.3em;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  svg {
+    display: inline-block;
+    margin-left: 6px;
+    vertical-align: middle;
+
+    path {
+      stroke: currentColor;
+    }
   }
 }
 
 .landingpage-grid {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column-reverse;
-  gap: 30px;
-  align-items: flex-end;
-  margin-bottom: -100px;
+  align-items: center;
+  gap: 2.5rem;
+  padding-top: 3.5rem;
 
-  .grid-column {
-    display: flex;
+  .landingpage-box {
     width: 100%;
+    margin-bottom: -3rem;
+  }
+
+  .landingpage-month {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   @media screen and (width > 800px) {
     flex-direction: row;
-
-    .grid-column {
-      width: 50%;
-    }
-  }
-
-  .column-right {
-    flex-direction: column;
     align-items: flex-end;
+    justify-content: space-between;
+
+    .landingpage-box {
+      width: 29rem;
+    }
+
+    .landingpage-month {
+      align-items: flex-end;
+      gap: 1.5rem;
+      width: 27rem;
+      margin-bottom: -1.5rem;
+    }
   }
 }
 
@@ -367,8 +506,157 @@ ul.dash-list {
     height: auto;
 
     path[fill="#fff"] {
-      fill: #fff2dd;
+      fill: var(--paperColor);
     }
+  }
+}
+
+.home-section {
+  padding-top: 7.5rem;
+
+  & + & {
+    padding-top: 5rem;
+  }
+}
+
+.home-vegetables {
+  display: grid;
+  gap: 2rem;
+
+  h2 {
+    margin-bottom: 1.25rem;
+  }
+
+  img {
+    width: min(16rem, 70%);
+  }
+
+  @media screen and (width > 800px) {
+    grid-template-columns: 18rem 1fr;
+    gap: 4rem;
+    align-items: center;
+
+    img {
+      width: 100%;
+    }
+  }
+}
+
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem 0.5rem;
+
+  a {
+    display: block;
+    padding: 0.75rem 0.5rem;
+    border-radius: 24px / 28px;
+    text-align: center;
+    color: var(--basecolor);
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.5rem;
+    transition: transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  a:hover img {
+    transform: rotate(-3deg) scale(1.04);
+  }
+
+  .current-month {
+    background-color: var(--monthBackground);
+    color: color-mix(in srgb, var(--monthColor) 75%, black);
+  }
+
+  @media screen and (width > 800px) {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.5rem 1rem;
+  }
+}
+
+.section-overview {
+  & + & {
+    margin-top: 5rem;
+  }
+
+  > h1,
+  > h2 {
+    margin-bottom: 2rem;
+  }
+}
+
+.season-columns {
+  display: grid;
+  gap: 2.5rem;
+
+  .season-title {
+    margin-bottom: 0.75rem;
+    font-size: 1.5rem;
+  }
+
+  @media screen and (width > 800px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.site-footer {
+  position: relative;
+  margin-top: 6rem;
+  padding: 2rem 0 3rem;
+  background-color: var(--groundColor);
+  color: var(--paperColor);
+
+  &:before {
+    @include wave;
+    bottom: calc(100% - 1px);
+    background: var(--groundColor);
+  }
+
+  a {
+    color: inherit;
+    text-underline-offset: 0.3em;
+
+    &:hover {
+      color: inherit;
+      text-decoration: underline;
+    }
+  }
+
+  :focus-visible {
+    outline-color: currentColor;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.75rem;
+    margin-top: 0.5rem;
+
+    a {
+      display: block;
+      padding: 0.35rem 0;
+    }
+  }
+
+  // Stands on the ground line
+  img {
+    position: absolute;
+    right: max(2rem, 50% - 30rem);
+    bottom: calc(100% - 0.75rem);
+    width: auto;
+    height: 9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    transition: none !important;
   }
 }
 
@@ -491,6 +779,13 @@ ul.dash-list {
     border: 1px solid black;
     border-radius: 1000px;
     pointer-events: none;
+    transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  &:hover:before {
+    transform: translate(-3px, 4px) scale(1.04);
+  }
+  &:hover:after {
+    transform: translate(4px, 5px) scale(1.03);
   }
   &:before {
     transform: translate(5px, 0) scale(1.03);
@@ -501,26 +796,7 @@ ul.dash-list {
 }
 
 .landingpage-box {
-  background-color: #fff2dd;
-
-  [data-theme="dark"] {
-    // @media (prefers-color-scheme: dark) {
-    background-color: #695940;
-  }
-
-  li a,
-  li a:hover {
-    color: var(--basecolor);
-  }
-
-  a > svg {
-    vertical-align: middle;
-    margin-left: 6px;
-    display: initial;
-    path {
-      stroke: var(--linkColor);
-    }
-  }
+  background-color: var(--paperColor);
 }
 
 .homescreen {

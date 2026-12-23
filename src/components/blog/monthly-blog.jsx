@@ -1,22 +1,19 @@
 import styles from "../../css/monthly-blog.module.scss";
 
 function MonthlyBlog(props) {
-  console.log("props", props);
   return (
-    <div
-      className={`wobble-round ${styles["monthly-blog"]}`}
+    <a
+      href={`/blog/aaret-i-haven/${props.slug}`}
+      class={`wobble-round ${styles["monthly-blog"]}`}
       style={{
         "--backgroundColorBoxLight": props.backgroundColor,
-        "--colorBoxLight": props.color,
-        "--backgroundColorBoxDark": props.color,
-        "--colorBoxDark": props.backgroundColor,
-        "--borderColorBox": props.color,
+        "--colorBoxLight": `color-mix(in srgb, ${props.color} 75%, black)`,
       }}
     >
-      <h5>{props.title}</h5>
+      <h1>{props.title}</h1>
       <p>{props.desc}</p>
-      <a href={`/blog/aaret-i-haven/${props.slug}`}>Læs mere</a>
-    </div>
+      <span>Læs mere</span>
+    </a>
   );
 }
 
