@@ -19,7 +19,6 @@ const components = {
 };
 
 const BlogPost = (props: RouteSectionProps<unknown>) => {
-  console.log("BlogPost blogSection");
   const blogSection = () => props.location.pathname.split("/")[2];
   const postSlug = () => props.location.pathname.split("/")[3];
 
@@ -31,7 +30,6 @@ const BlogPost = (props: RouteSectionProps<unknown>) => {
   const prevMeta = () => findPrevPost(actualSectionId(), postSlug());
   const nextMeta = () => findNextPost(actualSectionId(), postSlug());
 
-  console.log("BlogPost blogSection", actualSectionId());
   const breadcrumbs = createMemo(() => {
     const breadcrumbsarray: TBreadcrumb[] = [
       {
@@ -56,7 +54,7 @@ const BlogPost = (props: RouteSectionProps<unknown>) => {
   return (
     <main>
       <article class="blog-post">
-        <Title>andi.dev - {meta()?.title}</Title>
+        <Title>{`${meta()?.title} | Kolonihave.net`}</Title>
         <Meta name="og:title" content={meta()?.title} />
         <Meta name="description" content={meta()?.desc} />
         <Meta name="og:description" content={meta()?.desc} />
@@ -65,8 +63,8 @@ const BlogPost = (props: RouteSectionProps<unknown>) => {
           <PostCssVars meta={meta()} />
           <Breadcrumbs crumbs={breadcrumbs()} />
           <h1>{meta()?.title}</h1>
-          {meta()?.desc && <h2>{meta()?.desc}</h2>}
-          {meta()?.image && <img src={meta()?.image} alt={"Illustration"} />}
+          {meta()?.desc && <p class="lead">{meta()?.desc}</p>}
+          {meta()?.image && <img src={meta()?.image} alt="" />}
           <MDXProvider components={markdownComponents}>{props.children}</MDXProvider>
         </MDXArticle>
 

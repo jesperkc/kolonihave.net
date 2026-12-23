@@ -1,20 +1,7 @@
-import Breadcrumbs from "~/components/breadcrumbs";
-
 import styles from "~/css/calendar-year-style.module.scss";
 import { For, Suspense } from "solid-js";
-import { Post, Section } from "~/types";
-import { findSectionPosts } from "~/data/posts";
-
-const breadcrumbs = [
-  {
-    title: "Blog",
-    slug: "blog",
-  },
-  {
-    title: "Året i haven",
-    slug: "aaret-i-haven",
-  },
-];
+import type { Post } from "~/types";
+import { findSectionPosts, thumbnail } from "~/data/posts";
 
 const thismonth = new Date().getMonth();
 
@@ -37,12 +24,12 @@ const YearPageIndex = () => {
                     "--backgroundColorBox": month?.backgroundColor,
                     "--colorBox": month?.color,
                   }}
-                  class={thismonth === Number(i) ? "current-month superellipse" : "superellipse"}
+                  class={thismonth === i() ? "current-month superellipse" : "superellipse"}
                 >
                   <a href={`/blog/aaret-i-haven/${month?.slug}`}>
-                    <img src={month?.image} alt="illustration" />
+                    <img src={thumbnail(month?.image)} alt="" width="200" height="200" />
                   </a>
-                  <a href={`/blog/aaret-i-haven/${month?.slug}`} class="btn">
+                  <a href={`/blog/aaret-i-haven/${month?.slug}`} class="month-link">
                     <strong>{month?.title}</strong>
                   </a>
                 </li>

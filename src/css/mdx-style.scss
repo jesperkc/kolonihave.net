@@ -1,13 +1,14 @@
 .mdx {
   background-color: inherit;
 
-  --headlineColor: var(--headlineColorLight, --basecolor);
+  --headlineColor: color-mix(in srgb, var(--headlineColorLight, var(--basecolor)) 80%, black);
   [data-theme="dark"] {
     //@media (prefers-color-scheme: dark) {
     --headlineColor: var(--headlineColorDark, --basecolor);
   }
 
-  line-height: 1.5;
+  font-size: 1.0625rem;
+  line-height: 1.65;
 
   strong {
     color: inherit;
@@ -24,64 +25,63 @@
   h3,
   h4,
   h5,
-  h6,
-  p {
-    line-height: 1.1;
-    margin-bottom: 1rem;
+  h6 {
+    margin-bottom: 0.75rem;
   }
-  h1 {
-    font-size: 6rem;
 
+  h1 {
+    margin-bottom: 1.5rem;
     color: var(--headlineColor);
   }
-  h2 {
-    font-size: 3rem;
-  }
-  h3 {
-    font-size: 2.5rem;
-  }
-  h4 {
-    font-size: 2rem;
-  }
-  h5 {
-    font-size: 1.5rem;
-  }
-  h6 {
-    font-size: 1rem;
-  }
 
   p {
-    line-height: 1.5;
+    margin-bottom: 1rem;
   }
 
-  h1 + p {
-    margin-bottom: 3rem;
+  article > :is(p, ul, ol, blockquote) {
+    max-width: 40rem;
   }
 
-  p + h2,
-  p + h3,
-  p + h4 {
-    margin-top: 2rem;
+  article > :is(p, ul, ol, img) + :is(h2, h3, h4) {
+    margin-top: 2.5rem;
+  }
+
+  .lead {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    line-height: 1.35;
+    text-wrap: balance;
+    color: var(--headlineColor);
   }
 
   blockquote {
-    font-style: italic;
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-    // border-bottom: 3px solid var(--color);
+    margin-bottom: 2.5rem;
+    font-size: 1.1875rem;
+    line-height: 1.6;
+  }
+
+  a:not(.breadcrumbs a, .month-link) {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   article > img {
-    width: 40%;
-    float: right;
-    margin: 30px 0 30px 30px;
+    display: block;
+    width: min(20rem, 80%);
+    margin: 0 auto 2rem;
+
+    @media screen and (width > 800px) {
+      float: right;
+      width: 30%;
+      margin: 0 0 2rem 2rem;
+    }
   }
 
   img.illustration-s {
-    width: 30%;
+    max-width: 16rem;
   }
   img.illustration-xs {
-    width: 20%;
+    max-width: 10rem;
   }
 
   article > ul,
@@ -103,21 +103,21 @@
     padding-left: 2rem;
   }
   ol li:has(h3) {
-    --marginBottom: 3rem;
-    --markerSize: 2rem;
+    --marginBottom: 2rem;
+    --markerSize: 1.5rem;
   }
   ol li:has(h4) {
     --marginBottom: 2rem;
-    --markerSize: 1.5rem;
+    --markerSize: 1.375rem;
   }
   ol li {
     margin-bottom: var(--marginBottom);
   }
   ul li:has(h3) {
-    --markerSize: 3rem;
+    --markerSize: 1.5rem;
   }
   ul li:has(h4) {
-    --markerSize: 2rem;
+    --markerSize: 1.375rem;
   }
   ul li::marker {
     content: "— ";

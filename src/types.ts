@@ -8,6 +8,7 @@ export type Post = {
   featuredImageDesc?: string;
   desc: string;
   index: number;
+  season?: number;
   color?: string;
   backgroundColor?: string;
 };

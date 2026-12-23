@@ -1,6 +1,3 @@
-import { JSX } from "solid-js";
-import "./mdx.scss";
-
 const MDXArticle = (props: { children: any; meta?: any }) => {
   return (
     <div
