@@ -12,6 +12,15 @@
 
   strong {
     color: inherit;
+    font-weight: 700;
+  }
+  // The lead-in of a tip gets a highlighter stroke, tinted from the text colour
+  // so it works on every post background.
+  li > strong:first-child,
+  li > p:first-child > strong:first-child {
+    background: linear-gradient(transparent 55%, color-mix(in srgb, currentColor 20%, transparent) 55%);
+    box-decoration-break: clone;
+    padding: 0 0.15em;
   }
   article {
     // max-width: 1024px;
