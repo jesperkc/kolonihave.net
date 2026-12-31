@@ -101,14 +101,32 @@
 		{
 			"title": "Beskæring af frugttræer og bærbuske",
 			"desc": "Hvornår og hvordan du beskærer æble, pære, blomme, kirsebær og bær.",
-			"season": 4,
+			"season": 3,
 			"slug": "beskaering-af-frugttraeer"
 		},
 		{
 			"title": "Beskyt dine haveredskaber om vinteren",
-			"season": 4,
+			"season": 3,
 			"desc": "Rens, slib og opbevar redskaberne, så de holder i mange år.",
 			"slug": "beskyt-dine-haveredskaber"
+		},
+		{
+			"title": "Vinterbeskyttelse af haven",
+			"season": 3,
+			"desc": "Sådan beskytter du planter, krukker og vand mod frost og vinterfugt.",
+			"slug": "vinter-beskyttelse"
+		},
+		{
+			"title": "Sæt hvidløg om efteråret",
+			"season": 3,
+			"desc": "Sæt fed i oktober eller november, og høst store hvidløg i juli.",
+			"slug": "vinter-hvidloeg"
+		},
+		{
+			"title": "Spinat til efterår og tidligt forår",
+			"season": 3,
+			"desc": "Så i august og september, og få frisk spinat længe efter at resten er væk.",
+			"slug": "vinter-spinat"
 		},
 		{
 			"title": "Nyd haven i julemåneden",
@@ -123,28 +141,10 @@
 			"slug": "jule-krukker"
 		},
 		{
-			"title": "Vinterbeskyttelse af haven",
-			"season": 4,
-			"desc": "Sådan beskytter du planter, krukker og vand mod frost og vinterfugt.",
-			"slug": "vinter-beskyttelse"
-		},
-		{
 			"title": "Grønkål til vinteren",
 			"season": 4,
 			"desc": "Så om foråret, plant om sommeren og høst frisk grønkål hele vinteren.",
 			"slug": "vinter-groenkaal"
-		},
-		{
-			"title": "Sæt hvidløg om efteråret",
-			"season": 4,
-			"desc": "Sæt fed i oktober eller november, og høst store hvidløg i juli.",
-			"slug": "vinter-hvidloeg"
-		},
-		{
-			"title": "Spinat til efterår og tidligt forår",
-			"season": 4,
-			"desc": "Så i august og september, og få frisk spinat længe efter at resten er væk.",
-			"slug": "vinter-spinat"
 		},
 		{
 			"title": "Urter om vinteren",
