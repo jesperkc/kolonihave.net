@@ -10,8 +10,12 @@
   font-size: 1.0625rem;
   line-height: 1.65;
 
+  // Fauna One has no bold face and the browser's synthetic bold is faint,
+  // so a thin stroke thickens the letters.
   strong {
     color: inherit;
+    font-weight: 700;
+    -webkit-text-stroke: 0.025em currentColor;
   }
   article {
     // max-width: 1024px;
@@ -171,6 +175,28 @@
 //     height: auto;
 //   }
 // }
+
+.sowing-timeline {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  height: auto;
+  margin: 0 0 2rem;
+  font-size: 15px;
+  fill: currentColor;
+
+  .ink,
+  .grid {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+  }
+  .grid {
+    stroke-width: 1;
+    opacity: 0.2;
+  }
+}
 
 .blog-top-gallery {
   display: grid;

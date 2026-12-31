@@ -2,7 +2,7 @@
 	"monthlypost": [
 		{
 			"title": "Januar",
-			"desc": "Vigtige skridt forbereder forårets livlige grøde og blomster....",
+			"desc": "Planlæg sæsonen, pas på krukkerne og hjælp fuglene i årets koldeste måned.",
 			"backgroundColor": "#c3e3e5",
 			"color": "#0c315a",
 			"image": "/images/blog/january-garden-illustration.png",
@@ -10,7 +10,7 @@
 		},
 		{
 			"title": "Februar",
-			"desc": "Giv din have en forårsopfriskning med disse februarhave tips.",
+			"desc": "Forspir de første grøntsager, beskær æbletræer og gør klar til foråret.",
 			"backgroundColor": "#c3e3e5",
 			"color": "#0c315a",
 			"image": "/images/blog/february-garden-illustration.png",
@@ -18,7 +18,7 @@
 		},
 		{
 			"title": "Marts",
-			"desc": "Vårens ankomst markeres med vigtige opgaver.",
+			"desc": "Såsæsonen begynder: tomater inde, ærter og spinat ude.",
 			"backgroundColor": "#f5ffc2",
 			"color": "#db691b",
 			"image": "/images/blog/spring1-garden-illustration.png",
@@ -26,7 +26,7 @@
 		},
 		{
 			"title": "April",
-			"desc": "Såning, beskæring og forberedelse til blomstringens fest.",
+			"desc": "Så rodfrugter og salat, læg kartofler og hold øje med nattefrosten.",
 			"backgroundColor": "#f5ffc2",
 			"color": "#db691b",
 			"image": "/images/blog/spring2-garden-illustration.png",
@@ -34,7 +34,7 @@
 		},
 		{
 			"title": "Maj",
-			"desc": "Maj bringer liv til haven",
+			"desc": "Hærd dine planter af, og plant ud, når nattefrosten er ovre.",
 			"backgroundColor": "#f5ffc2",
 			"color": "#db691b",
 			"image": "/images/blog/spring3-garden-illustration.png",
@@ -42,7 +42,7 @@
 		},
 		{
 			"title": "Juni",
-			"desc": "Tips til en frodig og sund vækstsæson.",
+			"desc": "Vand klogt, høst de første afgrøder og hold snegle og ukrudt nede.",
 			"backgroundColor": "#bbddb1",
 			"color": "#871145",
 			"image": "/images/blog/summer1-garden-illustration.png",
@@ -50,7 +50,7 @@
 		},
 		{
 			"title": "Juli",
-			"desc": "Pleje, høst og omsorg for frodige planter.",
+			"desc": "Højsommer: høst løbende, vand, og så til efteråret.",
 			"backgroundColor": "#bbddb1",
 			"color": "#871145",
 			"image": "/images/blog/summer2-garden-illustration.png",
@@ -58,7 +58,7 @@
 		},
 		{
 			"title": "August",
-			"desc": "Sådan bevarer du sensommerens skønhed og forbereder efterår.",
+			"desc": "Høst, gem overskuddet og så de sidste afgrøder før efteråret.",
 			"backgroundColor": "#bbddb1",
 			"color": "#871145",
 			"image": "/images/blog/summer3-garden-illustration.png",
@@ -66,7 +66,7 @@
 		},
 		{
 			"title": "September",
-			"desc": "Tips til pleje før efteråret tager over.",
+			"desc": "Høst æbler og græskar, læg forårsløg og så grøngødning.",
 			"backgroundColor": "#eec86f",
 			"color": "#B44330",
 			"image": "/images/blog/fall1-garden-illustration.png",
@@ -74,7 +74,7 @@
 		},
 		{
 			"title": "Oktober",
-			"desc": "Tips til pleje før efteråret tager over.",
+			"desc": "Læg tulipaner og hvidløg, saml løv og gør klar til frosten.",
 			"backgroundColor": "#eec86f",
 			"color": "#B44330",
 			"image": "/images/blog/fall-44437-2.png",
@@ -82,7 +82,7 @@
 		},
 		{
 			"title": "November",
-			"desc": "Essentielle trin for vinterens forberedelse og vækst.",
+			"desc": "Vinterklargør drivhus, redskaber og krukker, og plant frugttræer.",
 			"backgroundColor": "#eec86f",
 			"color": "#B44330",
 			"image": "/images/blog/december-garden-illustration.png",
@@ -90,7 +90,7 @@
 		},
 		{
 			"title": "December",
-			"desc": "Vigtige tips til vinterens pleje og forberedelse.",
+			"desc": "Nyd roen, hent vintergrønt og pas på planter og fugle.",
 			"backgroundColor": "#c3e3e5",
 			"color": "#0c315a",
 			"image": "/images/blog/fall2-garden-illustration.png",
@@ -99,297 +99,480 @@
 	],
 	"inspiration": [
 		{
+			"title": "Beskæring af frugttræer og bærbuske",
+			"desc": "Hvornår og hvordan du beskærer æble, pære, blomme, kirsebær og bær.",
+			"season": 3,
+			"slug": "beskaering-af-frugttraeer"
+		},
+		{
+			"title": "Beskyt dine haveredskaber om vinteren",
+			"season": 3,
+			"desc": "Rens, slib og opbevar redskaberne, så de holder i mange år.",
+			"slug": "beskyt-dine-haveredskaber"
+		},
+		{
+			"title": "Vinterbeskyttelse af haven",
+			"season": 3,
+			"desc": "Sådan beskytter du planter, krukker og vand mod frost og vinterfugt.",
+			"slug": "vinter-beskyttelse"
+		},
+		{
+			"title": "Sæt hvidløg om efteråret",
+			"season": 3,
+			"desc": "Sæt fed i oktober eller november, og høst store hvidløg i juli.",
+			"slug": "vinter-hvidloeg"
+		},
+		{
+			"title": "Spinat til efterår og tidligt forår",
+			"season": 3,
+			"desc": "Så i august og september, og få frisk spinat længe efter at resten er væk.",
+			"slug": "vinter-spinat"
+		},
+		{
+			"title": "Nyd haven i julemåneden",
+			"season": 4,
+			"desc": "Hygge, fugle og vintergrønt i kolonihaven, når det er mørkt.",
+			"slug": "haven-i-december"
+		},
+		{
+			"title": "Juleglæde i krukkerne",
+			"desc": "Planter, der tåler decembervejret, og dem, der kun hører til indendørs.",
+			"season": 4,
+			"slug": "jule-krukker"
+		},
+		{
+			"title": "Grønkål til vinteren",
+			"season": 4,
+			"desc": "Så om foråret, plant om sommeren og høst frisk grønkål hele vinteren.",
+			"slug": "vinter-groenkaal"
+		},
+		{
+			"title": "Urter om vinteren",
+			"season": 4,
+			"desc": "Hvilke krydderurter klarer vinteren ude, og hvilke skal ind?",
+			"slug": "vinter-urter"
+		},
+		{
+			"title": "Vinterhavearbejde",
+			"season": 4,
+			"desc": "De opgaver, der giver mest mening fra december til februar.",
+			"slug": "vinterhavearbejde"
+		},
+		{
 			"title": "Forår i haven",
 			"desc": "Sådan kommer du godt i gang med haven tidligt på året",
 			"season": 1,
 			"slug": "foraar-i-haven"
 		},
 		{
+			"title": "Godt naboskab i haven",
+			"desc": "Lidt venlige råd om fugle, ukrudt, bål og planter, der helst vil brede sig.",
+			"season": 1,
+			"slug": "haveregler"
+		},
+		{
+			"title": "Havetips og tricks",
+			"desc": "Små greb, der sparer tid, vand og ærgrelser.",
+			"season": 1,
+			"slug": "havetips-og-tricks"
+		},
+		{
+			"title": "Kompost: sådan kommer du i gang",
+			"desc": "Hvad må i komposten, og hvordan får du god muld ud af have- og køkkenaffald?",
+			"season": 1,
+			"slug": "kompost"
+		},
+		{
+			"title": "Sædskifte i den lille køkkenhave",
+			"desc": "En enkel plan med fire bede, der forebygger sygdomme og udnytter næringen.",
+			"season": 1,
+			"slug": "saedskifte"
+		},
+		{
 			"title": "Sjov i haven med børnevenlige haveprojekter",
 			"season": 2,
+			"desc": "Syv projekter, der giver børn jord under neglene og lyst til haven.",
 			"slug": "boernevenlige-haveprojekter"
 		},
 		{
-			"title": "En guide til bivenlige haver",
-			"desc": "De bedste blomster til bier",
+			"title": "De bedste blomster til bier",
+			"desc": "Blomster fra det tidlige forår til sent efterår, så bier og sommerfugle altid har noget at leve af.",
 			"season": 2,
 			"slug": "de-bedste-blomster-til-bier"
 		},
 		{
-			"title": "De bedste salattyper at dyrke om sommeren",
+			"title": "De bedste salater at dyrke om sommeren",
 			"season": 2,
+			"desc": "Sorter og tricks, der giver sprød salat gennem hele sommeren uden stokløbning.",
 			"slug": "de-bedste-salattyper"
 		},
 		{
-			"title": "Sådan laver du hjemmelavet insektmiddel",
+			"title": "Dræbersnegle: sådan holder du dem nede",
+			"desc": "Iberisk skovsnegl i haven: indsamling, barrierer og godkendte midler.",
 			"season": 2,
+			"slug": "draebersnegle"
+		},
+		{
+			"title": "Hjemmelavet insektmiddel: gode husråd mod lus og myrer",
+			"season": 2,
+			"desc": "Husråd og nemme tricks mod bladlus, myrer og andre små gæster i haven.",
 			"slug": "hjemmelavet-insektmiddel"
 		},
 		{
-			"title": "Pampasgræs",
+			"title": "Jordbær i haven",
+			"desc": "Plantning, pleje og nye planter fra udløbere.",
 			"season": 2,
+			"slug": "jordbaer"
+		},
+		{
+			"title": "Pampasgræs: plantning, beskæring og vinterpleje",
+			"season": 2,
+			"desc": "Sådan får pampasgræs de store fjer i en dansk have: hvor det skal stå, hvornår det klippes, og hvordan det overvintrer.",
 			"slug": "pampas-graes"
 		},
 		{
 			"title": "Sådan dyrker du tomater i potter",
 			"season": 2,
+			"desc": "Vælg sort, potte og vanding, så du får tomater selv på lidt plads.",
 			"slug": "tomater-i-potter"
-		},
-		{
-			"title": "Beskyt dine haveredskaber om vinteren",
-			"season": 4,
-			"slug": "beskyt-dine-haveredskaber"
-		},
-		{
-			"title": "Nyd haven i julemåneden",
-			"season": 4,
-			"slug": "haven-i-december"
-		},
-		{
-			"title": "Tilføj juleglæde til dine krukker",
-			"desc": "Fem smukke planter til julens dekoration",
-			"season": 4,
-			"slug": "jule-krukker"
-		},
-		{
-			"title": "Vinter beskyttelse af din have",
-			"season": 4,
-			"slug": "vinter-beskyttelse"
-		},
-		{
-			"title": "Grønkål om vinteren",
-			"season": 4,
-			"slug": "vinter-groenkaal"
-		},
-		{
-			"title": "Hvidløg om vinteren",
-			"season": 4,
-			"slug": "vinter-hvidloeg"
-		},
-		{
-			"title": "Spinat om vinteren",
-			"season": 4,
-			"slug": "vinter-spinat"
-		},
-		{
-			"title": "Urter om vinteren",
-			"season": 4,
-			"slug": "vinter-urter"
-		},
-		{
-			"title": "Vinterhavearbejde",
-			"season": 4,
-			"slug": "vinterhavearbejde"
 		}
 	],
 	"quicktips": [
 		{
+			"title": "Beskær på det rigtige tidspunkt",
 			"slug": "beskaering"
 		},
 		{
+			"title": "Beskyt planter mod kulde",
 			"slug": "beskyt-planter-mod-kulde"
 		},
 		{
+			"title": "Hold på fugten",
 			"slug": "bevar-fugtighed"
 		},
 		{
+			"title": "Brug kompost",
 			"slug": "brug-kompost"
 		},
 		{
+			"title": "Vand med dryp",
 			"slug": "drypvandingssystem"
 		},
 		{
+			"title": "Giv planterne plads",
 			"slug": "giv-plads"
 		},
 		{
+			"title": "Så efter vejret, ikke månen",
 			"slug": "maanefaser"
 		},
 		{
+			"title": "Dyrk uden sprøjtemidler",
 			"slug": "organisk-have"
 		},
 		{
+			"title": "Forebyg skadedyr",
 			"slug": "skadedyr"
 		},
 		{
+			"title": "Skab læ og liv",
 			"slug": "sundt-mikroklima"
 		}
 	],
 	"groentsager": [
 		{
+			"title": "Ærter",
+			"desc": "Så tidligt, og spis dem direkte fra planten.",
+			"sow": "3-5",
+			"harvest": "6-8",
+			"slug": "aerter"
+		},
+		{
 			"title": "Agurker",
-			"sow": null,
-			"harvest": null,
+			"desc": "Så, pas og høst agurker i drivhus eller på friland.",
+			"indoor": "4",
+			"plant": "5-6",
+			"harvest": "7-9",
 			"slug": "agurker"
 		},
 		{
 			"title": "Artiskokker",
+			"desc": "Dyrk de store, flotte artiskokker i en solrig krog.",
+			"indoor": "2-4",
+			"plant": "5-6",
+			"harvest": "7-9",
 			"slug": "artiskokker"
 		},
 		{
 			"title": "Asparges",
-			"sow": "4,5",
-			"harvest": "5,6",
+			"desc": "Et aspargesbed giver høst i mange år, hvis du har tålmodighed.",
+			"plant": "4",
+			"harvest": "4-6",
 			"slug": "asparges"
 		},
 		{
 			"title": "Aubergine",
-			"sow": "1,3",
-			"harvest": "7,10",
+			"desc": "Varme og lys er nøglen til auberginer i Danmark.",
+			"indoor": "2-3",
+			"plant": "5",
+			"harvest": "8-10",
 			"slug": "aubergine"
 		},
 		{
 			"title": "Bladbede",
 			"tags": "mangold, sølvbede",
+			"desc": "Farverige stilke og store blade fra sommer til sent efterår.",
+			"sow": "4-7",
+			"harvest": "6-11",
 			"slug": "bladbede"
 		},
 		{
 			"title": "Bladselleri",
+			"desc": "Sprøde stængler kræver en lang sæson og rigeligt vand.",
+			"indoor": "3",
+			"plant": "5",
+			"harvest": "8-10",
 			"slug": "bladselleri"
 		},
 		{
 			"title": "Blomkål",
-			"sow": null,
-			"harvest": null,
+			"desc": "Faste, hvide hoveder kræver næring, vand og jævn vækst.",
+			"indoor": "3-4",
+			"sow": "4-5",
+			"plant": "5-6",
+			"harvest": "6-10",
 			"slug": "blomkaal"
 		},
 		{
 			"title": "Bønner",
+			"desc": "Busk- og stangbønner, sået når jorden er varm.",
+			"sow": "5-6",
+			"harvest": "7-9",
 			"slug": "boenner"
 		},
 		{
 			"title": "Broccoli",
-			"sow": null,
-			"harvest": null,
+			"desc": "Et stort hoved og mange sideskud bagefter.",
+			"indoor": "3-4",
+			"sow": "4-5",
+			"plant": "5-6",
+			"harvest": "6-10",
 			"slug": "broccoli"
 		},
 		{
 			"title": "Brøndkarse",
+			"desc": "En peberstærk bladurt, der elsker våde fødder.",
+			"sow": "4-5,8",
+			"harvest": "6-10",
 			"slug": "broendkarse"
 		},
 		{
 			"title": "Chili peber",
+			"desc": "Start tidligt, giv lys, og høst chili fra august.",
+			"indoor": "1-3",
+			"plant": "5",
+			"harvest": "8-10",
 			"slug": "chili-peber"
 		},
 		{
 			"title": "Courgette",
+			"desc": "En enkelt plante giver rigeligt hele sommeren.",
+			"indoor": "4",
+			"sow": "5",
+			"plant": "5-6",
+			"harvest": "7-9",
 			"slug": "courgetter"
 		},
 		{
 			"title": "Fennikel",
+			"desc": "Sprøde knolde med anissmag, sået efter midsommer for bedste resultat.",
+			"sow": "6-7",
+			"harvest": "8-10",
 			"slug": "fennikel"
 		},
 		{
 			"title": "Græskar",
+			"desc": "Fra spisegræskar til halloween: giv dem plads og næring.",
+			"indoor": "4",
+			"plant": "5-6",
+			"harvest": "9-10",
 			"slug": "graeskar"
 		},
 		{
 			"title": "Gulerødder",
-			"sow": null,
-			"harvest": null,
+			"desc": "Søde gulerødder kræver løs jord og net mod gulerodsfluen.",
+			"sow": "3-6",
+			"harvest": "6-11",
 			"slug": "guleroedder"
 		},
 		{
 			"title": "Havrerod",
+			"desc": "En glemt rodfrugt med mild, nøddeagtig smag.",
+			"sow": "4-5",
+			"harvest": "10-3",
 			"slug": "havrerod"
 		},
 		{
 			"title": "Hestebønner",
-			"sow": "3,5",
-			"harvest": "6,8",
+			"desc": "Den tidligste bælgfrugt: så allerede i marts.",
+			"sow": "3-4",
+			"harvest": "6-8",
 			"slug": "hesteboenner"
 		},
 		{
 			"title": "Hvidløg",
+			"desc": "Sæt om efteråret, høst i juli.",
+			"plant": "10-11",
+			"harvest": "7",
 			"slug": "hvidloeg"
 		},
 		{
 			"title": "Kål",
-			"sow": "Året rundt",
-			"harvest": "60 til 120 dage",
+			"desc": "Overblik over kålfamilien: såtid, pasning og sædskifte.",
+			"indoor": "3-4",
+			"plant": "5-6",
+			"harvest": "7-11",
 			"slug": "kaal"
 		},
 		{
 			"title": "Kålrabi",
+			"desc": "Hurtig, sprød og nem: klar på to til tre måneder.",
+			"indoor": "3",
+			"sow": "4-7",
+			"harvest": "6-10",
 			"slug": "kaalrabi"
 		},
 		{
 			"title": "Kartofler",
+			"desc": "Forspir, læg, hyp og høst.",
+			"plant": "4",
+			"harvest": "6-10",
 			"slug": "kartofler"
 		},
 		{
 			"title": "Knoldselleri",
-			"sow": null,
-			"harvest": null,
+			"desc": "Start tidligt og vand meget, så får du store knolde.",
+			"indoor": "2-3",
+			"plant": "5",
+			"harvest": "10-11",
 			"slug": "knoldselleri"
 		},
 		{
 			"title": "Løg",
+			"desc": "Fra sætteløg eller frø: løg til hele vinteren.",
+			"indoor": "2-3",
+			"plant": "4",
+			"harvest": "8-9",
 			"slug": "loeg"
 		},
 		{
 			"title": "Majroer",
+			"desc": "Milde, sprøde roer på få uger.",
+			"sow": "3-4,7-8",
+			"harvest": "5-6,9-10",
 			"slug": "majroer"
 		},
 		{
 			"title": "Pak choi",
+			"desc": "Hurtig asiatisk kål, der lykkes bedst sidst på sommeren.",
+			"sow": "6-8",
+			"harvest": "8-10",
 			"slug": "pak-choi"
 		},
 		{
 			"title": "Pastinak",
+			"desc": "Sød vinterrodfrugt, der bliver bedre af frost.",
+			"sow": "4-5",
+			"harvest": "10-3",
 			"slug": "pastinak"
 		},
 		{
 			"title": "Peberfrugt",
+			"desc": "Søde peberfrugter fra drivhuset.",
+			"indoor": "2-3",
+			"plant": "5",
+			"harvest": "7-10",
 			"slug": "peberfrugt"
 		},
 		{
 			"title": "Porre",
+			"desc": "Lange, hvide porrer til efterår og vinter.",
+			"indoor": "2-3",
+			"sow": "4",
+			"plant": "6",
+			"harvest": "8-4",
 			"slug": "porre"
 		},
 		{
 			"title": "Radiser",
-			"sow": null,
-			"harvest": null,
+			"desc": "Havens hurtigste afgrøde, klar på tre til fem uger.",
+			"sow": "3-9",
+			"harvest": "4-10",
 			"slug": "radiser"
 		},
 		{
 			"title": "Rødbede",
-			"sow": "3,8",
-			"harvest": "5,10",
+			"desc": "Nemme, holdbare og gode til både salat og sylt.",
+			"sow": "4-6",
+			"harvest": "7-10",
 			"slug": "roedbede"
 		},
 		{
 			"title": "Rosenkål",
-			"sow": "1,12",
-			"harvest": "1,12",
+			"desc": "Plant i forsommeren, høst hele vinteren.",
+			"sow": "4",
+			"plant": "6",
+			"harvest": "10-2",
 			"slug": "rosenkaal"
 		},
 		{
 			"title": "Rucola",
-			"sow": null,
-			"harvest": null,
+			"desc": "Peberstærke blade på få uger.",
+			"sow": "4-5,8",
+			"harvest": "5-6,9-10",
 			"slug": "rucola"
 		},
 		{
+			"title": "Salat",
+			"desc": "Så lidt og ofte, og få salat fra maj til oktober.",
+			"indoor": "3",
+			"sow": "4-8",
+			"harvest": "5-10",
+			"slug": "salat"
+		},
+		{
 			"title": "Skalotteløg",
+			"desc": "Et sætteløg bliver til en hel klynge.",
+			"plant": "4",
+			"harvest": "7-8",
 			"slug": "skalotteloeg"
 		},
 		{
 			"title": "Spinat",
+			"desc": "Så forår og sensommer, når vejret er køligt.",
+			"sow": "3-5,8-9",
+			"harvest": "5-6,9-11",
 			"slug": "spinat"
 		},
 		{
 			"title": "Squash",
+			"desc": "Vinter- og sommersquash: dyrkning og forskelle.",
+			"indoor": "4",
+			"plant": "5-6",
+			"harvest": "7-10",
 			"slug": "squash"
 		},
 		{
 			"title": "Svampe",
-			"sow": null,
-			"harvest": null,
+			"desc": "Dyrk østershatte og andre spisesvampe med købt mycelium.",
 			"slug": "svampe"
 		},
 		{
 			"title": "Tomater",
+			"desc": "Så i marts, plant ud i varmen, og høst hele sensommeren.",
+			"indoor": "3",
+			"plant": "5-6",
+			"harvest": "7-10",
 			"slug": "tomater"
 		}
 	]
