@@ -13,6 +13,7 @@ import { findNextPost, findPost, findPrevPost } from "~/data/posts";
 import { Frontmatter, Post } from "~/types";
 import { MDXProvider } from "solid-mdx";
 import { findSection } from "~/data/sections";
+import SowingTimeline from "~/components/blog/sowing-timeline";
 
 const components = {
   BlogTopGallery,
@@ -63,6 +64,7 @@ const BlogPost = (props: RouteSectionProps<unknown>) => {
           <PostCssVars meta={meta()} />
           <Breadcrumbs crumbs={breadcrumbs()} />
           <h1>{meta()?.title}</h1>
+          <SowingTimeline calendar={meta()} />
           {meta()?.desc && <p class="lead">{meta()?.desc}</p>}
           {meta()?.image && <img src={meta()?.image} alt="" />}
           <MDXProvider components={markdownComponents}>{props.children}</MDXProvider>

@@ -283,225 +283,296 @@
 		{
 			"title": "Ærter",
 			"desc": "Så tidligt, og spis dem direkte fra planten.",
+			"sow": "3-5",
+			"harvest": "6-8",
 			"slug": "aerter"
 		},
 		{
 			"title": "Agurker",
-			"sow": null,
-			"harvest": null,
 			"desc": "Så, pas og høst agurker i drivhus eller på friland.",
+			"indoor": "4",
+			"plant": "5-6",
+			"harvest": "7-9",
 			"slug": "agurker"
 		},
 		{
 			"title": "Artiskokker",
 			"desc": "Dyrk de store, flotte artiskokker i en solrig krog.",
+			"indoor": "2-4",
+			"plant": "5-6",
+			"harvest": "7-9",
 			"slug": "artiskokker"
 		},
 		{
 			"title": "Asparges",
-			"sow": "4,5",
-			"harvest": "5,6",
 			"desc": "Et aspargesbed giver høst i mange år, hvis du har tålmodighed.",
+			"plant": "4",
+			"harvest": "4-6",
 			"slug": "asparges"
 		},
 		{
 			"title": "Aubergine",
-			"sow": "1,3",
-			"harvest": "7,10",
 			"desc": "Varme og lys er nøglen til auberginer i Danmark.",
+			"indoor": "2-3",
+			"plant": "5",
+			"harvest": "8-10",
 			"slug": "aubergine"
 		},
 		{
 			"title": "Bladbede",
 			"tags": "mangold, sølvbede",
 			"desc": "Farverige stilke og store blade fra sommer til sent efterår.",
+			"sow": "4-7",
+			"harvest": "6-11",
 			"slug": "bladbede"
 		},
 		{
 			"title": "Bladselleri",
 			"desc": "Sprøde stængler kræver en lang sæson og rigeligt vand.",
+			"indoor": "3",
+			"plant": "5",
+			"harvest": "8-10",
 			"slug": "bladselleri"
 		},
 		{
 			"title": "Blomkål",
-			"sow": null,
-			"harvest": null,
 			"desc": "Faste, hvide hoveder kræver næring, vand og jævn vækst.",
+			"indoor": "3-4",
+			"sow": "4-5",
+			"plant": "5-6",
+			"harvest": "6-10",
 			"slug": "blomkaal"
 		},
 		{
 			"title": "Bønner",
 			"desc": "Busk- og stangbønner, sået når jorden er varm.",
+			"sow": "5-6",
+			"harvest": "7-9",
 			"slug": "boenner"
 		},
 		{
 			"title": "Broccoli",
-			"sow": null,
-			"harvest": null,
 			"desc": "Et stort hoved og mange sideskud bagefter.",
+			"indoor": "3-4",
+			"sow": "4-5",
+			"plant": "5-6",
+			"harvest": "6-10",
 			"slug": "broccoli"
 		},
 		{
 			"title": "Brøndkarse",
 			"desc": "En peberstærk bladurt, der elsker våde fødder.",
+			"sow": "4-5,8",
+			"harvest": "6-10",
 			"slug": "broendkarse"
 		},
 		{
 			"title": "Chili peber",
 			"desc": "Start tidligt, giv lys, og høst chili fra august.",
+			"indoor": "1-3",
+			"plant": "5",
+			"harvest": "8-10",
 			"slug": "chili-peber"
 		},
 		{
 			"title": "Courgette",
 			"desc": "En enkelt plante giver rigeligt hele sommeren.",
+			"indoor": "4",
+			"sow": "5",
+			"plant": "5-6",
+			"harvest": "7-9",
 			"slug": "courgetter"
 		},
 		{
 			"title": "Fennikel",
 			"desc": "Sprøde knolde med anissmag, sået efter midsommer for bedste resultat.",
+			"sow": "6-7",
+			"harvest": "8-10",
 			"slug": "fennikel"
 		},
 		{
 			"title": "Græskar",
 			"desc": "Fra spisegræskar til halloween: giv dem plads og næring.",
+			"indoor": "4",
+			"plant": "5-6",
+			"harvest": "9-10",
 			"slug": "graeskar"
 		},
 		{
 			"title": "Gulerødder",
-			"sow": null,
-			"harvest": null,
 			"desc": "Søde gulerødder kræver løs jord og net mod gulerodsfluen.",
+			"sow": "3-6",
+			"harvest": "6-11",
 			"slug": "guleroedder"
 		},
 		{
 			"title": "Havrerod",
 			"desc": "En glemt rodfrugt med mild, nøddeagtig smag.",
+			"sow": "4-5",
+			"harvest": "10-3",
 			"slug": "havrerod"
 		},
 		{
 			"title": "Hestebønner",
-			"sow": "3,5",
-			"harvest": "6,8",
 			"desc": "Den tidligste bælgfrugt: så allerede i marts.",
+			"sow": "3-4",
+			"harvest": "6-8",
 			"slug": "hesteboenner"
 		},
 		{
 			"title": "Hvidløg",
 			"desc": "Sæt om efteråret, høst i juli.",
+			"plant": "10-11",
+			"harvest": "7",
 			"slug": "hvidloeg"
 		},
 		{
 			"title": "Kål",
-			"sow": "Året rundt",
-			"harvest": "60 til 120 dage",
 			"desc": "Overblik over kålfamilien: såtid, pasning og sædskifte.",
+			"indoor": "3-4",
+			"plant": "5-6",
+			"harvest": "7-11",
 			"slug": "kaal"
 		},
 		{
 			"title": "Kålrabi",
 			"desc": "Hurtig, sprød og nem: klar på to til tre måneder.",
+			"indoor": "3",
+			"sow": "4-7",
+			"harvest": "6-10",
 			"slug": "kaalrabi"
 		},
 		{
 			"title": "Kartofler",
 			"desc": "Forspir, læg, hyp og høst.",
+			"plant": "4",
+			"harvest": "6-10",
 			"slug": "kartofler"
 		},
 		{
 			"title": "Knoldselleri",
-			"sow": null,
-			"harvest": null,
 			"desc": "Start tidligt og vand meget, så får du store knolde.",
+			"indoor": "2-3",
+			"plant": "5",
+			"harvest": "10-11",
 			"slug": "knoldselleri"
 		},
 		{
 			"title": "Løg",
 			"desc": "Fra sætteløg eller frø: løg til hele vinteren.",
+			"indoor": "2-3",
+			"plant": "4",
+			"harvest": "8-9",
 			"slug": "loeg"
 		},
 		{
 			"title": "Majroer",
 			"desc": "Milde, sprøde roer på få uger.",
+			"sow": "3-4,7-8",
+			"harvest": "5-6,9-10",
 			"slug": "majroer"
 		},
 		{
 			"title": "Pak choi",
 			"desc": "Hurtig asiatisk kål, der lykkes bedst sidst på sommeren.",
+			"sow": "6-8",
+			"harvest": "8-10",
 			"slug": "pak-choi"
 		},
 		{
 			"title": "Pastinak",
 			"desc": "Sød vinterrodfrugt, der bliver bedre af frost.",
+			"sow": "4-5",
+			"harvest": "10-3",
 			"slug": "pastinak"
 		},
 		{
 			"title": "Peberfrugt",
 			"desc": "Søde peberfrugter fra drivhuset.",
+			"indoor": "2-3",
+			"plant": "5",
+			"harvest": "7-10",
 			"slug": "peberfrugt"
 		},
 		{
 			"title": "Porre",
 			"desc": "Lange, hvide porrer til efterår og vinter.",
+			"indoor": "2-3",
+			"sow": "4",
+			"plant": "6",
+			"harvest": "8-4",
 			"slug": "porre"
 		},
 		{
 			"title": "Radiser",
-			"sow": null,
-			"harvest": null,
 			"desc": "Havens hurtigste afgrøde, klar på tre til fem uger.",
+			"sow": "3-9",
+			"harvest": "4-10",
 			"slug": "radiser"
 		},
 		{
 			"title": "Rødbede",
-			"sow": "3,8",
-			"harvest": "5,10",
 			"desc": "Nemme, holdbare og gode til både salat og sylt.",
+			"sow": "4-6",
+			"harvest": "7-10",
 			"slug": "roedbede"
 		},
 		{
 			"title": "Rosenkål",
-			"sow": "1,12",
-			"harvest": "1,12",
 			"desc": "Plant i forsommeren, høst hele vinteren.",
+			"sow": "4",
+			"plant": "6",
+			"harvest": "10-2",
 			"slug": "rosenkaal"
 		},
 		{
 			"title": "Rucola",
-			"sow": null,
-			"harvest": null,
 			"desc": "Peberstærke blade på få uger.",
+			"sow": "4-5,8",
+			"harvest": "5-6,9-10",
 			"slug": "rucola"
 		},
 		{
 			"title": "Salat",
 			"desc": "Så lidt og ofte, og få salat fra maj til oktober.",
+			"indoor": "3",
+			"sow": "4-8",
+			"harvest": "5-10",
 			"slug": "salat"
 		},
 		{
 			"title": "Skalotteløg",
 			"desc": "Et sætteløg bliver til en hel klynge.",
+			"plant": "4",
+			"harvest": "7-8",
 			"slug": "skalotteloeg"
 		},
 		{
 			"title": "Spinat",
 			"desc": "Så forår og sensommer, når vejret er køligt.",
+			"sow": "3-5,8-9",
+			"harvest": "5-6,9-11",
 			"slug": "spinat"
 		},
 		{
 			"title": "Squash",
 			"desc": "Vinter- og sommersquash: dyrkning og forskelle.",
+			"indoor": "4",
+			"plant": "5-6",
+			"harvest": "7-10",
 			"slug": "squash"
 		},
 		{
 			"title": "Svampe",
-			"sow": null,
-			"harvest": null,
 			"desc": "Dyrk østershatte og andre spisesvampe med købt mycelium.",
 			"slug": "svampe"
 		},
 		{
 			"title": "Tomater",
 			"desc": "Så i marts, plant ud i varmen, og høst hele sensommeren.",
+			"indoor": "3",
+			"plant": "5-6",
+			"harvest": "7-10",
 			"slug": "tomater"
 		}
 	]
