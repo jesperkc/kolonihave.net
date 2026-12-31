@@ -165,8 +165,8 @@
 			"slug": "foraar-i-haven"
 		},
 		{
-			"title": "Haveregler, du bør kende",
-			"desc": "Sprøjtemidler, fuglereder, afbrænding og invasive planter.",
+			"title": "Godt naboskab i haven",
+			"desc": "Lidt venlige råd om fugle, ukrudt, bål og planter, der helst vil brede sig.",
 			"season": 1,
 			"slug": "haveregler"
 		},
@@ -213,9 +213,9 @@
 			"slug": "draebersnegle"
 		},
 		{
-			"title": "Hjemmelavet insektmiddel: husråd, regler og det, der virker",
+			"title": "Hjemmelavet insektmiddel: gode husråd mod lus og myrer",
 			"season": 2,
-			"desc": "Ufarlige husråd og mekanisk bekæmpelse mod bladlus, myrer og andre skadedyr, og hvad du ikke må sprøjte med.",
+			"desc": "Husråd og nemme tricks mod bladlus, myrer og andre små gæster i haven.",
 			"slug": "hjemmelavet-insektmiddel"
 		},
 		{
