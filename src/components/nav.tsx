@@ -25,6 +25,11 @@ const Nav = () => {
               </li>
             )}
           </For>
+          <li>
+            <a href="/soeg" aria-current={location.pathname === "/soeg" ? "page" : undefined}>
+              Søg
+            </a>
+          </li>
         </ul>
       </div>
       <WobblyLine class={"wobbly"} />
