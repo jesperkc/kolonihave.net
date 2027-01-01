@@ -159,6 +159,12 @@
 			"slug": "vinterhavearbejde"
 		},
 		{
+			"title": "Spiretest af gamle frø",
+			"desc": "Find ud af, om frøene fra sidste år stadig kan bruges, før du bestiller nye.",
+			"season": 4,
+			"slug": "spiretest"
+		},
+		{
 			"title": "Forår i haven",
 			"desc": "Sådan kommer du godt i gang med haven tidligt på året",
 			"season": 1,
