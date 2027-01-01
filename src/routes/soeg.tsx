@@ -73,7 +73,7 @@ const SearchPage = () => {
           commit();
         }}
       >
-        <label for="search-input">Søg i alle indlæg</label>
+        <label for="search-input">Søg i alle tips, tricks, artikler og gode råd</label>
         <input
           ref={input}
           id="search-input"
